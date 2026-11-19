@@ -82,6 +82,7 @@ h1{margin:0;font-size:clamp(26px,5vw,38px);line-height:1.15;font-weight:800;text
 .prac{margin:16px 0 4px;border:1.5px solid #9FD3D8;background:#F3FAFA;border-radius:16px;padding:14px}
 .prach{display:flex;align-items:center;justify-content:space-between;gap:8px}.prach .lab{margin:0;font-weight:800;font-size:16px}
 .draft{font-size:12px;font-weight:700;background:#FFF4D6;border:1px solid #E2C36B;color:#6B5200;border-radius:999px;padding:2px 10px}
+.pracCard{margin-bottom:18px}.pracCard .maphead{align-items:center}
 .pracsub{margin:4px 0 10px;font-size:13.5px;color:var(--ink2)}
 .pi{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:start}
 .pi.on{border-color:#2F7552;background:#F1FAF4}
@@ -120,6 +121,7 @@ h1{margin:0;font-size:clamp(26px,5vw,38px);line-height:1.15;font-weight:800;text
 .field small{display:block;font-weight:400;font-size:13px;color:var(--ink2);margin:-2px 0 6px}
 textarea{width:100%;min-height:120px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;line-height:1.5;color:var(--ink);background:#FFFEFB}
 .saved{font-size:13px;color:#13767A;min-height:18px;margin-top:6px}
+.lvd:empty,.saved:empty{min-height:0;margin:0}
 details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:#FCFBF8}
 summary{cursor:pointer;padding:12px 14px;font-weight:700;font-size:15px;min-height:44px;display:flex;align-items:center}
 details ol{margin:0;padding:0 34px 14px 14px;font-size:15px;line-height:1.6;color:var(--ink)}
@@ -214,12 +216,6 @@ table.map th.rowh{text-align:right;font-size:13.5px}
       </div>
       <div class="pv"><p class="lab" id="lvLab">היכן בית הספר נמצא היום?</p><div class="seg2" id="lvBtns" role="group" aria-label="סרגל מיקום"></div><p class="lvd" id="lvd"></p></div>
       <div class="saved" id="saved"></div>
-      <section class="prac" aria-labelledby="pracT">
-        <div class="prach"><p class="lab" id="pracT">פרקטיקות מוצעות</p><span class="draft">טיוטה לבדיקה</span></div>
-        <p class="pracsub" id="pracSub"></p>
-        <div id="pracList"></div>
-        <button type="button" class="more" id="pracMore"></button>
-      </section>
       <details open>
         <summary>נקודות לדיון בחדר המורים</summary>
         <ol>
@@ -236,6 +232,14 @@ table.map th.rowh{text-align:right;font-size:13.5px}
 
 
 <div class="wrap" style="padding-top:0">
+  <section class="card pracCard" id="pracCard" aria-labelledby="pracT">
+    <div class="maphead">
+      <div><h2 id="pracT">פרקטיקות מוצעות</h2><p id="pracSub"></p></div>
+      <span class="draft">טיוטה לבדיקה</span>
+    </div>
+    <div id="pracList"></div>
+    <button type="button" class="more" id="pracMore"></button>
+  </section>
   <section class="card" id="summary" aria-labelledby="sumTitle">
     <div class="maphead">
       <div><h2 id="sumTitle">סיכום השיח</h2><p>כל מה שנכתב מתעדכן כאן. "העתקה לבינה לניתוח" מעתיקה את הסיכום יחד עם הנחיה לניתוח, ומוכנה להדבקה בכלי בינה מאושר.</p></div>
