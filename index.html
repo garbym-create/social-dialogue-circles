@@ -76,7 +76,7 @@ h1{margin:0;font-size:clamp(26px,5vw,38px);line-height:1.15;font-weight:800;text
 .seg2 button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .lens{margin:8px 0 0;padding:10px 30px 10px 12px;background:#F8F6F1;border-radius:12px;font-size:14.5px;line-height:1.6}
 .lens[hidden]{display:none}
-.lvd{margin:6px 0 0;font-size:14px;color:var(--ink2);min-height:20px}
+.lvd{margin:6px 0 0;font-size:14px;color:var(--ink2);min-height:20px}.lvx{display:block;margin-top:4px;font-size:13px}.pq{display:block;font-weight:700;color:var(--ink);margin-bottom:2px}
 .cell .lv{font-size:11.5px;font-weight:700}
 .link{background:#F6F1FC;border:1.5px solid #C9AEE8;border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:15px;line-height:1.55}.link b{color:#5B2E91;display:block;margin-bottom:2px}
 .prac{margin:16px 0 4px;border:1.5px solid #9FD3D8;background:#F3FAFA;border-radius:16px;padding:14px}
@@ -195,7 +195,7 @@ table.map th.rowh{text-align:right;font-size:13.5px}
 
     <section class="card" id="card" aria-live="polite" aria-label="הצירוף לשיח">
       <div class="combo" id="combo"></div>
-      <div class="namebox" id="namebox" hidden><label for="axisName">שם התחום שלכם (פלח ריק)</label><input id="axisName" type="text" maxlength="28" placeholder="למשל: מוגנות, קשר עם הורים…"></div>
+      <div class="namebox" id="namebox" hidden><label for="axisName">שם התחום שלכם (ייחודיות)</label><input id="axisName" type="text" maxlength="28" placeholder="למשל: מוגנות, קשר עם הורים…"></div>
       <p class="q" id="question"></p>
       <div class="howto">
         <p class="howt">מה עושים?</p>
@@ -219,8 +219,8 @@ table.map th.rowh{text-align:right;font-size:13.5px}
       <details open>
         <summary>נקודות לדיון בחדר המורים</summary>
         <ol>
-          <li>איפה זה כבר קורה בבית הספר?</li>
-          <li>מה עדיין לא עובד בבית הספר, ומדוע?</li>
+          <li>מה מצליח? מה כבר עובד?</li>
+          <li>מה עדיין לא עובד? מדוע?</li>
           <li>אילו שגרות, סדירויות ומבנים יש לבסס?</li>
           <li>מה יהיה הצעד הבא?</li>
         </ol>
@@ -267,19 +267,19 @@ table.map th.rowh{text-align:right;font-size:13.5px}
 
 <script>
 const P=[
- {n:"קרבה, שייכות ותקשורת",l:["קרבה,","שייכות","ותקשורת"],fs:16,d:"היכרות עמוקה ויכולת לשיח פתוח ומכבד, שמאפשרים פעולה משותפת.",s:"#1F7A80",t:"#D3ECEE",h:"#9FD3D8"},
- {n:"הכרה במגוון והכלה",l:["הכרה","במגוון","והכלה"],fs:16,d:"מרחב שבו כל תלמיד ותלמידה מרגישים שרואים אותם, מעורבים ויכולים לתרום בדרכם.",s:"#7A6600",t:"#F3EAB4",h:"#E6D46A"},
- {n:"אמון הדדי",l:["אמון","הדדי"],fs:18,d:"מרחב בטוח להבעת דעות מגוונות, להתנסות, לטעות ולסיוע הדדי.",s:"#2F7552",t:"#D8EEDF",h:"#9ED2B0"},
- {n:"עידוד שיתופי פעולה",l:["עידוד","שיתופי","פעולה"],fs:16,d:"הזדמנויות לעבודה קבוצתית שבה הלמידה, ההתקדמות וההישגים נבנים יחד.",s:"#557A12",t:"#E6F1CF",h:"#BFDB8C"},
- {n:"אחריות משותפת",l:["אחריות","משותפת"],fs:17,d:"מחויבות משותפת למטרות הקבוצה וליוזמות שחשובות ללומדים וללומדות.",s:"#2F5A9E",t:"#DCE5F5",h:"#A9BFE6"},
- {n:"העצמה ואוטונומיה",l:["העצמה","ואוטונומיה"],fs:15,d:"שיתוף הלומדים בקבלת החלטות על התכנון, העיצוב והכללים של הפעילויות.",s:"#185786",t:"#D2E4F2",h:"#97C1E2"}
+ {n:"קרבה, שייכות ותקשורת",l:["קרבה,","שייכות","ותקשורת"],fs:16,q:"האם אני מרגיש חלק ושיש לי עם מי לדבר?",d:"היכרות עמוקה עם כל תלמיד ותלמידה, ערוצי תקשורת מקדמי שיח פתוח ומכבד, שיתוף התלמידים בקביעת הנורמות והכללים ודרכי אכיפתם.",s:"#1F7A80",t:"#D3ECEE",h:"#9FD3D8"},
+ {n:"הכרה במגוון והכלה",l:["הכרה","במגוון","והכלה"],fs:16,q:"האם רואים את הייחודיות שלי ונותנים לה מקום?",d:"כל תלמיד ותלמידה מרגישים שרואים אותם, מעורבים ויכולים לתרום בדרכם הייחודית.",s:"#7A6600",t:"#F3EAB4",h:"#E6D46A"},
+ {n:"אמון הדדי",l:["אמון","הדדי"],fs:18,q:"האם אני מרגיש בטוח לפעול, להתנסות ולטעות?",d:"מרחב בטוח להבעת דעות מגוונות, להתנסות, לטעות ולעזור זה לזה.",s:"#2F7552",t:"#D8EEDF",h:"#9ED2B0"},
+ {n:"עידוד שיתופי פעולה",l:["עידוד","שיתופי","פעולה"],fs:16,q:"האם אנחנו לומדים ופועלים יחד?",d:"הזדמנויות לעבודה בקבוצה, שבה הלמידה, ההתקדמות וההישגים נבנים יחד.",s:"#557A12",t:"#E6F1CF",h:"#BFDB8C"},
+ {n:"אחריות משותפת",l:["אחריות","משותפת"],fs:17,q:"האם אנחנו מחויבים יחד למטרות ולמימושן?",d:"מעקב קבוצתי אחר התקדמות ועמידה ביעדים משותפים.",s:"#2F5A9E",t:"#DCE5F5",h:"#A9BFE6"},
+ {n:"העצמה ואוטונומיה",l:["העצמה","ואוטונומיה"],fs:15,q:"האם יש לי קול, בחירה והשפעה על המתרחש?",d:"שיתוף התלמידים בקבלת החלטות על התכנון, העיצוב והכללים של הפעילויות.",s:"#185786",t:"#D2E4F2",h:"#97C1E2"}
 ];
 const A=[
- {n:"ערכים ומיומנויות חברתיות",l:["ערכים","ומיומנויות","חברתיות"],fs:14,sh:"ערכים ומיומנויות חברתיות",d:"למידה חברתית-ערכית בחיבור לערכי מפתח הל״ב, ערכי הלכידות והשייכות, וטיפוח מיומנויות SEL כאורח חיים בית ספרי, ולא רק כשיעור. הטמעת בינה חברתית.",s:"#6E3FA3",t:"#EADFF5",h:"#C9AEE8"},
- {n:"מנהיגות ומעורבות",l:["מנהיגות","ומעורבות"],sh:"מנהיגות ומעורבות",d:"פעלנות ויזמות תלמידים דרך תפקידים משמעותיים בכיתה, במועצה, בבית הספר ובקהילה.",s:"#A3316A",t:"#F6DDE8",h:"#E8A9C6"},
- {n:"פ״סקול חברתי",l:["פ״סקול","חברתי"],sh:"פ״סקול חברתי",d:"מעטפת חברתית-ערכית ליום הלימודים: פתיחה רכה וסגירה רפלקטיבית.",s:"#B14E22",t:"#F9E2D6",h:"#F0B597"},
- {n:"מעגל השנה",l:["מעגל","השנה"],sh:"מעגל השנה",d:"ערכים ומיומנויות שנגזרים מימי הלוח, מהחגים ומהמועדים, בחיבור לנושא השנתי (שורשי עמ״י) ולזיכרון השואה (בשבילי הזיכרון).",s:"#7D3A78",t:"#F1DDEF",h:"#D9A7D4"},
- {n:"פלח ריק",l:[""],sh:"פלח ריק",blank:1,d:"פלח ריק: כל קבוצה או בית ספר מוסיפים כאן תחום, תוכנית או נושא שחשוב להם.",s:"#6B6676",t:"#F4F2EE",h:"#DCD8D0"}
+ {n:"ערכים ומיומנויות חברתיות",l:["ערכים","ומיומנויות","חברתיות"],fs:14,sh:"ערכים ומיומנויות חברתיות",d:"למידה חברתית-ערכית בחיבור לערכי מפתח הל״ב, ללכידות ולשייכות, וטיפוח SEL באורח החיים הבית ספרי.",s:"#6E3FA3",t:"#EADFF5",h:"#C9AEE8"},
+ {n:"מנהיגות ומעורבות",l:["מנהיגות","ומעורבות"],sh:"מנהיגות ומעורבות",d:"פעלנות ויזמות של תלמידים באמצעות תפקידים משמעותיים בכיתה, במועצה, בבית הספר ובקהילה.",s:"#A3316A",t:"#F6DDE8",h:"#E8A9C6"},
+ {n:"פ״סקול חברתי",l:["פ״סקול","חברתי"],sh:"פ״סקול חברתי",d:"מעטפת חברתית-ערכית ליום הלימודים: פתיחת יום רכה וסגירת יום רפלקטיבית.",s:"#B14E22",t:"#F9E2D6",h:"#F0B597"},
+ {n:"מעגל השנה",l:["מעגל","השנה"],sh:"מעגל השנה",d:"ערכים ומיומנויות חברתיות שנגזרים מימי הלוח, מהחגים ומהמועדים, לצד הנושא השנתי וזיכרון השואה.",s:"#7D3A78",t:"#F1DDEF",h:"#D9A7D4"},
+ {n:"ייחודיות",l:[""],sh:"ייחודיות",blank:1,d:"ייחודיות: תחום, תוכנית, יעד או נושא שחשוב לכם לקדם.",s:"#6B6676",t:"#F4F2EE",h:"#DCD8D0"}
 ];
 const R={o1:206,o2:298,m1:104,m2:197,c:92};
 const NS="http://www.w3.org/2000/svg";
@@ -389,12 +389,12 @@ function paint(){
   mid.querySelectorAll('.seg').forEach(s=>{const i=+s.dataset.i;const on=i===st.a;s.setAttribute('fill',on?A[i].h:A[i].t);s.setAttribute('stroke-width',on?6:3.5);s.setAttribute('aria-pressed',on)});
 }
 const $=id=>document.getElementById(id);
-const PV=[["צוות מוביל",["איך זה מתבטא בתוכנית העבודה ובסדרי העדיפויות?","אילו מבנים, זמנים ומשאבים מאפשרים את זה?","מה אנחנו משדרים לצוות במעשים ובשפה?"]],
- ["מחנכת",["מה קורה בשעת החינוך ובמפגשים היומיומיים?","מה אני צריכה כדי לקיים את זה לאורך זמן?","מה מתחרה אצלי על הזמן?"]],
- ["מורים מקצועיים",["איך זה נכנס לשיעורים שלי, גם מחוץ לשעת חינוך?","מה אני יודע/ת על התוכנית החברתית?","מה הייתי צריך/ה כדי לקחת חלק?"]],
- ["תלמידים",["מה אנחנו מרגישים כשאנחנו נכנסים לכיתה?","מי שואל לדעתנו, ואיפה אנחנו משפיעים?","על מה אנחנו מספרים בבית?"]],
- ["הורים",["מה הילד/ה מספר/ת בבית?","איך אנחנו מוזמנים להיות שותפים?","מה אנחנו רואים בטקסים, באירועים ובהודעות?"]]];
-const LV=[["מתחיל","קורה באופן נקודתי, ביוזמה של אנשים בודדים. אין עדיין שגרה או שפה משותפת."],["מתפתח","קורה בחלק מהכיתות או מהזמן. יש ניסיונות לשגרה, אבל זה עדיין תלוי באנשים."],["מבוסס","חלק מהשגרה הבית ספרית: שפה משותפת, אחריות ברורה, ותלמידים שותפים."]];
+const PV=[["צוות מוביל",["כיצד התחום והעיקרון באים לידי ביטוי בתוכנית העבודה ובסדרי העדיפויות שלנו?","אילו מבנים, משאבים וזמנים קיימים?","איזה מסר אנחנו מעבירים לצוות?"]],
+ ["מחנכת",["מה נראה בשעת החינוך ובמפגשים היומיומיים?","מה אני צריכה כדי לקדם את התחום לאורך זמן?","מה מקשה עליי לקדם את התחום ומה יסייע לי בכך?"]],
+ ["מורים מקצועיים",["איך אנחנו חווים את התחום והעיקרון בחיי היומיום בבית הספר?","מה התפקיד והאחריות שלנו בקידומם?","למה אנחנו זקוקים כדי לקדם את התחום?"]],
+ ["תלמידים",["מה אנחנו מרגישים כשאנחנו נכנסים לבית הספר?","באילו תחומים אנחנו משפיעים?","מה היינו רוצים שיקרה אחרת?"]],
+ ["הורים",["מה הילד/ה שלי מספר/ת בבית?","באיזה אופן אני מרגיש/ה שותף/ה ומיודע/ת?","מה היינו רוצים לדעת, לראות או לקבל מבית הספר כדי להיות שותפים יותר?"]]];
+const LV=[["מתחיל","קורה באופן נקודתי, יוזמה של מספר חברי צוות בלבד. אין שגרה או שפה משותפת.","אירוע חד-פעמי, כיתה אחת","״זה תלוי במחנכת״"],["מתפתח","קורה בחלק מהכיתות או בחלק מהזמן. יש ניסיונות לבסס שגרה, אבל זה עדיין תלוי אנשים.","יישום במספר כיתות, שגרה חלקית","״התחלנו, אבל לא בכל השכבות״"],["מבוסס","קיימת שגרה בית ספרית ברורה. יש שפה משותפת, נורמות מקובלות, התלמידים שותפים.","בכל הכיתות ובמרחב","״ככה כולם עושים אצלנו״"]];
 let pv=0;
 // migrate old shape {see,hear,lvl} -> {pv:{0:{...}}}
 for(const k in store){const v=store[k];if(v&&!v.pv&&(v.see||v.hear||v.lvl!=null)){store[k]={pv:{0:{see:v.see||'',hear:v.hear||'',lvl:v.lvl}},notes:''}}}
@@ -405,14 +405,14 @@ function ensure(){const k=key();if(!store[k])store[k]={pv:{},notes:''};if(!store
 function prune(){const k=key();const c=store[k];if(!c)return;for(const i in c.pv){if(!pvHas(c.pv[i]))delete c.pv[i]}if(!Object.keys(c.pv).length&&!(c.notes||'').trim()&&!(c.chosen&&c.chosen.length))delete store[k]}
 function renderPV(){const c=cur();$('pvBtns').innerHTML=PV.map((x,i)=>`<button type="button" role="tab" data-i="${i}" aria-pressed="${i===pv}" aria-selected="${i===pv}">${x[0]}${pvHas(pvd(c,i))?'<span class="ok" aria-label="מולא"></span>':''}</button>`).join('')}
 const PVOF=['הצוות המוביל','המחנכת','המורים המקצועיים','התלמידים','ההורים'];
-function renderLV(){$('lvLab').textContent=`היכן בית הספר נמצא היום, מנקודת המבט של ${PVOF[pv]}?`;const v=pvd(cur(),pv).lvl;$('lvBtns').innerHTML=LV.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${v===i}">${i+1}. ${x[0]}</button>`).join('');$('lvd').textContent=v!=null?LV[v][1]:''}
+function renderLV(){$('lvLab').textContent=`היכן בית הספר נמצא היום, מנקודת המבט של ${PVOF[pv]}?`;const v=pvd(cur(),pv).lvl;$('lvBtns').innerHTML=LV.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${v===i}">${i+1}. ${x[0]}</button>`).join('');$('lvd').innerHTML=v!=null?`${LV[v][1]}<span class="lvx"><b>רואים:</b> ${LV[v][2]} · <b>שומעים:</b> ${LV[v][3]}</span>`:''}
 function fillFields(){const d=pvd(cur(),pv);$('see').value=d.see||'';$('hear').value=d.hear||'';grow($('see'));grow($('hear'))}
 function axisDesc(a){return a.blank?(customAxis.trim()?`<b>התחום:</b> ${esc(customAxis.trim())}`:'<b>התחום:</b> כתבו למעלה את שם התחום שלכם.'):`<b>התחום:</b> ${a.d}`}
 function esc(x){return String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function applyCustom(){const b=A.find(x=>x.blank);b.n=customAxis.trim()||'פלח ריק';b.sh=b.n;const t=document.getElementById('blankLbl');if(t){const w=b.n.split(' ');const half=Math.ceil(w.length/2);const ls=customAxis.trim()?(w.length>1?[w.slice(0,half).join(' '),w.slice(half).join(' ')]:[b.n]):[''];const fs=15.5,lh=fs*1.18,top=-(ls.length-1)*lh/2;t.innerHTML=ls.map((x,j)=>`<tspan x="0" y="${(top+j*lh+fs*.35).toFixed(1)}">${x.replace(/[<&]/g,'')}</tspan>`).join('')}}
+function applyCustom(){const b=A.find(x=>x.blank);b.n=customAxis.trim()||'ייחודיות';b.sh=b.n;const t=document.getElementById('blankLbl');if(t){const w=b.n.split(' ');const half=Math.ceil(w.length/2);const ls=customAxis.trim()?(w.length>1?[w.slice(0,half).join(' '),w.slice(half).join(' ')]:[b.n]):[''];const fs=15.5,lh=fs*1.18,top=-(ls.length-1)*lh/2;t.innerHTML=ls.map((x,j)=>`<tspan x="0" y="${(top+j*lh+fs*.35).toFixed(1)}">${x.replace(/[<&]/g,'')}</tspan>`).join('')}}
 function renderHead(){const p=P[st.p],a=A[st.a];
   $('pName').textContent=p.n;$('aName').textContent=a.n;
-  $('pDef').textContent=p.d;$('aDef').innerHTML=axisDesc(a).replace('<b>התחום:</b> ','');
+  $('pDef').innerHTML=`<span class="pq">${p.q}</span>${p.d}`;$('aDef').innerHTML=axisDesc(a).replace('<b>התחום:</b> ','');
   $('pickP').style.background=p.h;$('pickP').style.borderColor=p.s;
   $('pickA').style.background=a.h;$('pickA').style.borderColor=a.s;
   $('combo').innerHTML=`<span class="chip" style="border-color:${p.s};background:${p.t}">${p.n}</span><span class="times" aria-hidden="true">×</span><span class="chip" style="border-color:${a.s};background:${a.t}">${esc(a.n)}</span>`;
@@ -424,7 +424,7 @@ function render(){
   renderPV();renderLV();renderPrac();renderSummary();
 }
 function renderMap(){}
-function axisName(j){return A[j].blank?(customAxis.trim()||'פלח ריק'):A[j].n}
+function axisName(j){return A[j].blank?(customAxis.trim()||'ייחודיות'):A[j].n}
 function summaryText(){
   let o='סיכום השיח: עדשה חברתית\n';
   P.forEach((p,i)=>A.forEach((a,j)=>{const c=store[i+'-'+j];if(!c)return;
@@ -518,7 +518,7 @@ function aiText(){
 
 `;
 
-  o+='ששת העקרונות הפדגוגיים:\n'+P.map((p,i)=>`${i+1}. ${p.n}: ${p.d}`).join('\n')+'\n\n';
+  o+='ששת העקרונות הפדגוגיים:\n'+P.map((p,i)=>`${i+1}. ${p.n} (${p.q}): ${p.d}`).join('\n')+'\n\n';
   o+='התחומים בתוכנית החברתית:\n'+A.filter(a=>!a.blank).map(a=>`- ${a.n}: ${a.d}`).join('\n')+(customAxis.trim()?`\n- ${customAxis.trim()}: תחום נוסף שבית הספר בחר.`:'')+'\n\n';
   o+='שלבי המיקום:\n'+LV.map(l=>`- ${l[0]}: ${l[1]}`).join('\n')+'\n\n';
   o+='נקודות המבט: '+PV.map(x=>x[0]).join(', ')+'.\n\n';
